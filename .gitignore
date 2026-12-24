@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Saved KV caches are large (up to ~470 MB each) and are recreated by every run
+*.safetensors
+results/**/kv/
+results/**/kv_files/
+
+# macOS
+.DS_Store
